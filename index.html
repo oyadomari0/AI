@@ -8,8 +8,25 @@
 </head>
 <body>
     <h1>Concentration Game</h1>
+
+    <div id="game-info">
+        <div class="score-container">
+            <span>Player 1: </span>
+            <span id="player1-score">0</span>
+        </div>
+        <div id="turn-display">Player 1's Turn</div>
+        <div class="score-container">
+            <span>Player 2: </span>
+            <span id="player2-score">0</span>
+        </div>
+    </div>
+
     <div id="game-board"></div>
-    <button>Reset Game</button>
+
+    <div id="game-result"></div>
+
+    <button id="reset-button">Reset Game</button>
+
     <script src="script.js"></script>
 </body>
 </html>
